@@ -10,9 +10,11 @@ Item Ducts are similar to hoppers in that the move items from place to place. Ho
 
 <p>The inventory slots below the gauge are used to either fill or drain buckets. Placing empty buckets on the left will cause the pump to fill them and move them to the right. Conversely, placing filled buckets on the left will drain them into the pump and move the empty bucket to the right.</p>
 
-<p>The remaining inventory space is the player's inventory.</p></img>
+<p>The remaining inventory space is the player's inventory.</p>
 
-<p>Test Paragraph</p>
+<p>Item moving blocks such as hoppers and item ducts can be used to load empty or filled buckets into the pump, and may also be used to remove the freshly emptied or filled buckets.</p>
+
+<p>If a redstone current is applied to the pump, it will halt any process it is currently undertaking, such as filling and draining buckets, or pumping liquid into another liquid handler.</p>
 
 <br></br>
 ***
