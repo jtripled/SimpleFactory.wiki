@@ -1,4 +1,4 @@
-![](https://dl.dropboxusercontent.com/s/x2h0xat7bcbkjec/item_duct_world.png)
+![](https://dl.dropboxusercontent.com/s/gxri4ne5gke2b5l/pump_world.png)
 ### About
 Pumps are used to move liquids around. They will pull liquids from directly above themselves, and push liquids in a specific direction similar to how hoppers move items.
 ***
