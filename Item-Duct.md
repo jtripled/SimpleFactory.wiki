@@ -1,4 +1,4 @@
-![](https://dl.dropboxusercontent.com/s/q8ygt9u1o1le7aq/grated_hopper_world.png)
+![](https://dl.dropboxusercontent.com/s/x2h0xat7bcbkjec/item_duct_world.png)
 ### About
 Item Ducts are similar to hoppers in that the move items from place to place. However, they cannot pull items from other inventories in the way hoppers do. Instead, they will push one item at a time into one of the (up to 5) connected inventories.
 ***
