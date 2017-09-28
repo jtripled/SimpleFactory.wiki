@@ -4,5 +4,5 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 ***
 ### UI
 Test text 21
-<img src="https://dl.dropboxusercontent.com/s/rifwilxcv0pu6l8/grated_hopper_ui.png" width="256">
+<BR CLEAR=”left” /> <img src="https://dl.dropboxusercontent.com/s/rifwilxcv0pu6l8/grated_hopper_ui.png" width="256">
 Test text
