@@ -12,12 +12,7 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 <br></br>
 ***
 ### Crafting
-
-<img src="https://dl.dropboxusercontent.com/s/6gcbjciskolhvhv/grated_hopper_recipe1.png" width="256" align="left">
-<img src="https://dl.dropboxusercontent.com/s/6gcbjciskolhvhv/grated_hopper_recipe1.png" width="256" align="right">
-</img></img>
-
-<br></br><br></br><br></br><br></br><br></br><br></br>
+This item has no currently listed recipes.
 ***
 ### Used In
 This item is not used in any recipes.
