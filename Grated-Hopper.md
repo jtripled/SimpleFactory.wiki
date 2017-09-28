@@ -12,9 +12,9 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 ***
 ### Crafting
 <div class="begin-examples"></div>
-<table style="width=400px">
+<table style="width:400px">
   <tr>
-    <th style="width=50%">One</th>
+    <th style="width:50%">One</th>
     <th>Two</th>
   </tr>
   <tr>
