@@ -11,13 +11,9 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 <br></br>
 ***
 ### Crafting
-<div id="left" style="display: inline-block;width:45%;height:400px;float:left;"> 
-    <ul style="">
+<div id="left" style="display:inline-block;width:45%;height:400px;float:left;"> 
 Test2
-    </ul>
 </div>
 <div id="right" style="display:inline-block; width:45%; height:400px;float:right;"> 
-    <ul style="">
 Test1
-    </ul>
 </div>
