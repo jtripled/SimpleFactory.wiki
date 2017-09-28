@@ -12,6 +12,15 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 ***
 ### Crafting
 <div class="begin-examples"></div>
+<style>
+table:nth-of-type(1) {
+    display:table;
+    width:100%;
+}
+table:nth-of-type(1) th:nth-of-type(2) {
+    width:10%;
+}
+</style>
 <table style="width=400px">
   <tr>
     <td>One</td>
