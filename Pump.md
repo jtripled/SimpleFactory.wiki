@@ -1,6 +1,6 @@
 ![](https://dl.dropboxusercontent.com/s/x2h0xat7bcbkjec/item_duct_world.png)
 ### About
-Item Ducts are similar to hoppers in that the move items from place to place. However, they cannot pull items from other inventories in the way hoppers do. Instead, they will push one item at a time into one of the (up to 5) connected inventories.
+Pumps are used to move liquids around. They will pull liquids from directly above them if there is a fluid container or block of liquid in that space.
 ***
 ### Use
 
@@ -11,6 +11,10 @@ Item Ducts are similar to hoppers in that the move items from place to place. Ho
 <p>The inventory slots below the gauge are used to either fill or drain buckets. Placing empty buckets on the left will cause the pump to fill them and move them to the right. Conversely, placing filled buckets on the left will drain them into the pump and move the empty bucket to the right.</p>
 
 <p>The remaining inventory space is the player's inventory.</p>
+
+<p>A pump will pull a free block of liquid into its tank if there is a source block of liquid above it. If there is another fluid containing block above it (such as a tank), it will pull this liquid in as well at a rate of 1000mB per second.</p>
+
+<p>The pump will also transfer liquid into a neighboring fluid container if the direction the pump is facing points to the container at a rate of 1000mB per second.</p>
 
 <p>Item moving blocks such as hoppers and item ducts can be used to load empty or filled buckets into the pump, and may also be used to remove the freshly emptied or filled buckets.</p>
 
