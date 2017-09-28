@@ -1,1 +1,20 @@
-Pump Description
+![](https://dl.dropboxusercontent.com/s/x2h0xat7bcbkjec/item_duct_world.png)
+### About
+Item Ducts are similar to hoppers in that the move items from place to place. However, they cannot pull items from other inventories in the way hoppers do. Instead, they will push one item at a time into one of the (up to 5) connected inventories.
+***
+### Use
+
+<img src="https://dl.dropboxusercontent.com/s/7vxvu51dxw8cd1r/pump_gui.png" width="256" align="left">
+
+<p>The single top inventory slot is the slot from which this item duct transfers and receives items. Items can be manually passed in or pushed into the duct from another item-moving block.</p>
+
+<p>The remaining inventory space is, of course, the player's inventory.</p></img>
+
+<br></br>
+***
+### Crafting
+This item has no currently listed recipes.
+
+***
+### Used In
+This item is not used in any recipes.
