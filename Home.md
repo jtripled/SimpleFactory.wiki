@@ -1,1 +1,2 @@
-Welcome to the SimpleFactory wiki!
+# About SimpleFactory
+
