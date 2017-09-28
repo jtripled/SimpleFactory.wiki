@@ -11,8 +11,3 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 <br></br>
 ***
 ### Crafting
-| Crafted With |    Used In    |
-|:------------:|:-------------:|
-| <img src="https://dl.dropboxusercontent.com/s/6gcbjciskolhvhv/grated_hopper_recipe1.png" width="130" align="left"> |  left-aligned |
-| col 2 is |    centered   |
-| col 3 is | right-aligned |
