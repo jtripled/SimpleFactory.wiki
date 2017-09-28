@@ -12,6 +12,8 @@ Item Ducts are similar to hoppers in that the move items from place to place. Ho
 
 <p>The remaining inventory space is the player's inventory.</p></img>
 
+<p>Test Paragraph</p>
+
 <br></br>
 ***
 ### Crafting
