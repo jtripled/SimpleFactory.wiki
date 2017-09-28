@@ -9,7 +9,7 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 <p>The second inventory row is the filter inventory. Any item in this row will allow the hopper to accept that type of item.</p>
 <p>The remaining inventory space is, of course, the player's inventory.</p></img>
 
-<br></br>
+
 ***
 ### Crafting
 
