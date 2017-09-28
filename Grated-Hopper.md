@@ -13,41 +13,11 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 ### Crafting
 <div id="left" style="display: inline-block;width:45%;height:400px;float:left;"> 
     <ul style="">
-        <a href=""> 
-        <img src=""> </a> </br>
-
-        <h4>Ways to Get Involved</h4> </br>
-        <a href="">Design Thinking with Jacquelyn</a> </br>
-        <a href="">Running Meetings </a> </br>
-        <a href="">Preparing and Running Playbacks</a> </br>
-        <a href="">Working with Users</a> </br>
-        <a href="">See all topics</a> </br>
-
-        <a href=""> 
-        <img src=""> </a> </br>
-
-
-        <a href=""> </br> Find and share useful tools for day-to-day design     work</a> </br>  
-
+Test2
     </ul>
-
 </div>
-
-
-
 <div id="right" style="display:inline-block; width:45%; height:400px;float:right;"> 
     <ul style="">
-      <a href=""> 
-        <img src=""> </a> </br>
-
-        <h4>Latest Posts</h4>
-        <a href="">Slimming down on features for a more delightful experience</a> </br>
-        <a href="">CitiBike: First 100 Days Visualized</a> </br>
-        <a href="">Development and Design Go Hand-in-Hand When Creating Smarter Cities</a> </br>
-        <a href="">Story 2.0: The Surprising Thing About the Next Wave of Narrative</a> </br>
-        <a href="">See all blog posts</a> </br>
-
-          <a href=""> 
-        <img src=""> </a> </br>
-
-        <a href="">Get engaged, educated and empowered to do Design Thinking</a>
+Test1
+    </ul>
+</div>
