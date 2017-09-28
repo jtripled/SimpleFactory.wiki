@@ -20,3 +20,4 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 <br></br><br></br><br></br><br></br><br></br><br></br>
 ***
 ### Used In
+This item is not used in any recipes.
