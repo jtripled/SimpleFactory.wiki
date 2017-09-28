@@ -13,7 +13,6 @@ Tanks are used for the storage of fluids. Tanks do not move the fluids by themse
 <p>Tanks can be stacked to increase their capacity by 16000mB each. Stacked tanks are treated as the same tank by the game.</p>
 
 <br></br>
-<br></br>
 ***
 ### Crafting
 This item has no currently listed recipes.
