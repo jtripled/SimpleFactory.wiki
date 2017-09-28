@@ -11,7 +11,7 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 <br></br>
 ***
 ### Crafting
-<div style="float: left; width: 300px; height:400px;>
+<div style="float: left; width:100%; height:400px;>
 <table style="width:100%">
   <tr>
     <th style="width:50%">One</th>
@@ -22,7 +22,3 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
   </tr>
 </table>
 </div>
-<div class="end-examples"></div>
-|fruit | quantity |
-|------|----------|
-| apple|        33|
