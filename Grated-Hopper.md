@@ -11,9 +11,8 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 <br></br>
 ***
 ### Crafting
-<div id="left" style="display:inline-block;width:45%;float:left;"> 
-Test2
-</div>
-<div id="right" style="display:inline-block;width:45%;float:right;"> 
-Test1
-</div>
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
