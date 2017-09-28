@@ -7,10 +7,10 @@
  Tank](https://github.com/jtripled/SimpleFactory/wiki/Tank)   
 [![](https://github.com/jtripled/SimpleFactory/blob/master/src/main/resources/assets/simplefactory/textures/item/pump.png) 
  Pump](https://github.com/jtripled/SimpleFactory/wiki/Pump)  
-[![](https://github.com/jtripled/SimpleFactory/blob/master/src/main/resources/assets/simplefactory/textures/item/fluid_duct.png) Fluid Duct](https://github.com/jtripled/SimpleFactory/wiki/FluidDuct)  
+[![](https://github.com/jtripled/SimpleFactory/blob/master/src/main/resources/assets/simplefactory/textures/item/fluid_duct.png) Fluid Duct](https://github.com/jtripled/SimpleFactory/wiki/Fluid-Duct)  
 ***
 **Item Handling**  
 
 
-[![](https://github.com/jtripled/SimpleFactory/blob/master/src/main/resources/assets/simplefactory/textures/item/grated_hopper.png) Grated Hopper](https://github.com/jtripled/SimpleFactory/wiki/GratedHopper)  
-[![](https://github.com/jtripled/SimpleFactory/blob/master/src/main/resources/assets/simplefactory/textures/item/item_duct.png) Item Duct](https://github.com/jtripled/SimpleFactory/wiki/ItemDuct) 
+[![](https://github.com/jtripled/SimpleFactory/blob/master/src/main/resources/assets/simplefactory/textures/item/grated_hopper.png) Grated Hopper](https://github.com/jtripled/SimpleFactory/wiki/Grated-Hopper)  
+[![](https://github.com/jtripled/SimpleFactory/blob/master/src/main/resources/assets/simplefactory/textures/item/item_duct.png) Item Duct](https://github.com/jtripled/SimpleFactory/wiki/Item-Duct) 
