@@ -6,9 +6,9 @@ Item Ducts are similar to hoppers in that the move items from place to place. Ho
 
 <img src="https://dl.dropboxusercontent.com/s/3rmq58rq3fyz0bq/item_duct_gui.png" width="256" align="left">
 
-<p>The single top inventory slot is the slot from which this item duct transfers and receives items. Items can be manually passed in or pushed into the duct from another item-moving block.</p>
+<p>The duct transfers items to the next container from the single inventory slot. Items can be manually passed in or pushed into the duct from another item-moving block.</p>
 
-<p>The remaining inventory space is, of course, the player's inventory.</p></img>
+<p>The remaining inventory space is the player's inventory.</p></img>
 
 <br></br>
 ***
