@@ -10,7 +10,7 @@ Tanks are used for the storage of fluids. Tanks do not move the fluids by themse
 
 <p>The remaining inventory space is the player's inventory.</p>
 
-<p>Tanks can be stacked to increase their capacity by 16000mB each.</p>
+<p>Tanks can be stacked to increase their capacity by 16000mB each. Stacked tanks are treated as the same tank by the game.</p>
 
 <br></br>
 <br></br>
