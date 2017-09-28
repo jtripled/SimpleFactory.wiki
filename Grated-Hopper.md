@@ -4,7 +4,7 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 ***
 ### UI
 <img src="https://dl.dropboxusercontent.com/s/rifwilxcv0pu6l8/grated_hopper_ui.png" width="256" align="left">
-The top inventory row is the hopper inventory. This row behaves as the traditional hopper inventory behaves, however you cannot place items into it if they have not been added to the filter.<br/>
+The top inventory row is the hopper inventory. This row behaves as the traditional hopper inventory behaves, however you cannot place items into it if they have not been added to the filter.<p />
 
 
 The second inventory row is the filter inventory. Any item in this row will allow the hopper to accept that type of item.
