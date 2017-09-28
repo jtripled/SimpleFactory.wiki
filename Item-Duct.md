@@ -13,12 +13,8 @@ Item Ducts are similar to hoppers in that the move items from place to place. Ho
 <br></br>
 ***
 ### Crafting
+This item has no currently listed recipes.
 
-<img src="https://dl.dropboxusercontent.com/s/6gcbjciskolhvhv/grated_hopper_recipe1.png" width="256" align="left">
-<img src="https://dl.dropboxusercontent.com/s/6gcbjciskolhvhv/grated_hopper_recipe1.png" width="256" align="right">
-</img></img>
-
-<br></br><br></br><br></br><br></br><br></br><br></br>
 ***
 ### Used In
 This item is not used in any recipes.
