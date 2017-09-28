@@ -11,3 +11,13 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 <br></br>
 ***
 ### Crafting
+<div class="begin-examples"></div>
+article .begin-examples ~ h3,
+article .begin-examples ~ p,
+article .begin-examples ~ .highlight {
+    width: 50%;
+}
+.end-examples {
+    clear: both;
+}
+<div class="end-examples"></div>
