@@ -11,8 +11,8 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 <br></br>
 ***
 ### Crafting
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
+| Tables   |      Are      |
+|----------|:-------------:|
+| ![](https://dl.dropboxusercontent.com/s/6gcbjciskolhvhv/grated_hopper_recipe1.png) |  left-aligned |
+| col 2 is |    centered   |
+| col 3 is | right-aligned |
