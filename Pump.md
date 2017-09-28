@@ -6,9 +6,9 @@ Item Ducts are similar to hoppers in that the move items from place to place. Ho
 
 <img src="https://dl.dropboxusercontent.com/s/7vxvu51dxw8cd1r/pump_gui.png" width="256" align="left">
 
-<p>The gauge across the top of the UI is the level of fluid in the pump. A pump can hold up to 8000 mB of liquid.</p>
+<p>The gauge across the top displays the level of liquid in the pump. A pump can hold up to 8000 mB of liquid.</p>
 
-<p>The inventory slots below the gauge are used by the pump to either fill or drain buckets. By placing empty buckets in the left side, the pump will begin filling them and moving them to the right side. Conversely, placing filled buckets on the left will drain them into the pump and move the empty bucket to the right.</p>
+<p>The inventory slots below the gauge are used to either fill or drain buckets. Placing empty buckets on the left will cause the pump to fill them and move them to the right. Conversely, placing filled buckets on the left will drain them into the pump and move the empty bucket to the right.</p>
 
 <p>The remaining inventory space is, of course, the player's inventory.</p></img>
 
