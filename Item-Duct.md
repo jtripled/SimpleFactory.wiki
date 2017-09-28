@@ -5,9 +5,8 @@ Item Ducts are similar to hoppers in that the move items from place to place. Ho
 ### Use
 
 <img src="https://dl.dropboxusercontent.com/s/3rmq58rq3fyz0bq/item_duct_gui.png" width="256" align="left">
-<p>The top inventory row is the hopper inventory. This row behaves as the traditional hopper inventory behaves, however you cannot place items into it if they have not been added to the filter.</p>
 
-<p>The second inventory row is the filter inventory. Any item in this row will allow the hopper to accept that type of item.</p>
+<p>The single top inventory slot is the slot from which this item duct transfers and receives items. Items can be manually passed in or pushed into the duct from another item-moving block.</p>
 
 <p>The remaining inventory space is, of course, the player's inventory.</p></img>
 
