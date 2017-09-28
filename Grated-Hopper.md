@@ -3,6 +3,6 @@
 The Grated Hopper behaves identically to the Vanilla Hopper with one added piece of functionality. It allows the player to specify which items (up to 5) will be permitted through it.
 ***
 ### UI
-Test text 21
-<BR CLEAR=”left” /> <img src="https://dl.dropboxusercontent.com/s/rifwilxcv0pu6l8/grated_hopper_ui.png" width="256">
+<BR CLEAR=”left” />
+Test text 21<img src="https://dl.dropboxusercontent.com/s/rifwilxcv0pu6l8/grated_hopper_ui.png" width="256">
 Test text
