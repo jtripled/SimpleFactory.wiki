@@ -9,4 +9,6 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 <p>The remaining inventory space is, of course, the player's inventory.</p></img>
 
 
+
+
 ***
