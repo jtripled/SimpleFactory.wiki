@@ -1,6 +1,6 @@
 ![](https://dl.dropboxusercontent.com/s/x2h0xat7bcbkjec/item_duct_world.png)
 ### About
-Tanks are used for the storage of fluids. Tanks do not move the fluids by themselves in any way. They must be filled with pumps or ducts, and they must be drained with a pump.
+Tanks are used for the storage of fluids. Tanks do not move fluids by themselves in any way. They must be filled with pumps or ducts, and they must be drained with a pump.
 ***
 ### Use
 
