@@ -24,5 +24,5 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 </div>
 <div class="end-examples"></div>
 |fruit | quantity |
-|------|---------:|
+|------|----------|
 | apple|        33|
