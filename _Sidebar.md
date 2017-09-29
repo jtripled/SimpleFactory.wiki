@@ -34,5 +34,5 @@ Diamond Cable
 **Machines**
 
 
-Automatic Crafting Table
+Automatic Crafting Table  
 Electric Furnace
