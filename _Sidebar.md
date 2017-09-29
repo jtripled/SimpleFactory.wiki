@@ -28,5 +28,8 @@ Sticky Repeater
 Energy Cell  
 Solar Panel  
 Generator
+Iron Cable
+Gold Cable
+Diamond Cable
 ***
 **Machines**
