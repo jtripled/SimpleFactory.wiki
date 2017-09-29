@@ -24,3 +24,10 @@ Sticky Comparator
 Sticky Repeater
 ***
 **Energy Handling**
+
+
+Energy Cell  
+Solar Panel  
+Generator
+***
+**Machines**
