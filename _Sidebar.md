@@ -4,8 +4,7 @@
 
 
 [![](https://github.com/jtripled/SimpleFactory/blob/master/src/main/resources/assets/simplefactory/textures/item/grated_hopper.png) Grated Hopper](https://github.com/jtripled/SimpleFactory/wiki/Grated-Hopper)  
-[![](https://github.com/jtripled/SimpleFactory/blob/master/src/main/resources/assets/simplefactory/textures/item/item_duct.png) Item Duct](https://github.com/jtripled/SimpleFactory/wiki/Item-Duct)  
-Automatic Crafting Table
+[![](https://github.com/jtripled/SimpleFactory/blob/master/src/main/resources/assets/simplefactory/textures/item/item_duct.png) Item Duct](https://github.com/jtripled/SimpleFactory/wiki/Item-Duct)
 ***
 **Fluid Handling**
 
@@ -35,4 +34,5 @@ Diamond Cable
 **Machines**
 
 
+Automatic Crafting Table
 Electric Furnace
