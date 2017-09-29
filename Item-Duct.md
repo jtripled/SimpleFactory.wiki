@@ -8,7 +8,7 @@ Item Ducts are similar to hoppers in that the move items from place to place. Ho
 
 <p>The duct transfers items to the next container from the single inventory slot. Items can be manually passed in or pushed into the duct from another item-moving block.</p>
 
-<p>If connected to multiple containers, the duct will pass one item to each in a cycle, allowing items to be divided evenly.</p>
+<p>If connected to multiple containers, the duct will pass one item to each in a cycle, allowing items to be distributed evenly.</p>
 
 <p>The remaining inventory space is the player's inventory.</p>
 
