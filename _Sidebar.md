@@ -10,7 +10,7 @@ Automatic Crafting Table
 **Fluid Handling**
 
 
-[<img src="https://dl.dropboxusercontent.com/s/5equo9wlret3nry/tank_icon.png" width="16" align="left">Tank](https://github.com/jtripled/SimpleFactory/wiki/Tank)   
+[![](https://dl.dropboxusercontent.com/s/5equo9wlret3nry/tank_icon.png) Tank](https://github.com/jtripled/SimpleFactory/wiki/Tank)   
 [![](https://github.com/jtripled/SimpleFactory/blob/master/src/main/resources/assets/simplefactory/textures/item/pump.png) 
  Pump](https://github.com/jtripled/SimpleFactory/wiki/Pump)  
 [![](https://github.com/jtripled/SimpleFactory/blob/master/src/main/resources/assets/simplefactory/textures/item/fluid_duct.png) Fluid Duct](https://github.com/jtripled/SimpleFactory/wiki/Fluid-Duct)  
