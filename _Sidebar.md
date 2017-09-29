@@ -33,3 +33,6 @@ Gold Cable
 Diamond Cable
 ***
 **Machines**
+
+
+Electric Furnace
