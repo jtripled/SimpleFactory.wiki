@@ -20,7 +20,6 @@ Pumps are used to move liquids around. They will pull liquids from directly abov
 
 <p>If a redstone current is applied to the pump, it will halt any process it is currently undertaking, such as filling and draining buckets, or pumping liquid into another liquid handler.</p>
 
-<br></br>
 ***
 ### Crafting
 This item has no currently listed recipes.
