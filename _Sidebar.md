@@ -17,5 +17,8 @@
 [![](https://github.com/jtripled/SimpleFactory/blob/master/src/main/resources/assets/simplefactory/textures/item/fluid_duct.png) Fluid Duct](https://github.com/jtripled/SimpleFactory/wiki/Fluid-Duct)  
 ***
 **Signal Handling**
+Sticky Redstone  
+Sticky Comparator  
+Sticky Repeater
 ***
 **Energy Handling**
