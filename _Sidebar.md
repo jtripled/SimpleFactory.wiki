@@ -21,18 +21,7 @@ Sticky Redstone
 Sticky Comparator  
 Sticky Repeater
 ***
-**Energy Handling**
-
-
-Energy Cell  
-Solar Panel  
-Generator  
-Iron Cable  
-Gold Cable  
-Diamond Cable
-***
 **Machines**
 
 
-Automatic Crafting Table  
-Electric Furnace
+Automatic Crafting Table
