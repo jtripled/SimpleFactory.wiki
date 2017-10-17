@@ -22,7 +22,11 @@ Pumps are used to move liquids around. They will pull liquids from directly abov
 
 ***
 ### Crafting
-This item has no currently listed recipes.
+| | | |
+|:-:|:-:|:-:|
+|Iron Ingot|          |Iron Ingot|
+|Iron Ingot|Bucket    |Iron Ingot|
+|          |Iron Ingot|          |
 
 ***
 ### Used In
