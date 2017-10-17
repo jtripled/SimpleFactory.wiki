@@ -16,7 +16,13 @@ Fluid ducts behave similarly to pumps, and are also used to transport fluids. Du
 <br></br>
 ***
 ### Crafting
-This item has no currently listed recipes.
+| | | |
+|:-:|:-:|:-:|
+|Iron Ingot|Iron Ingot|Iron Ingot|
+|          |Bucket    |          |
+|Iron Ingot|Iron Ingot|Iron Ingot|
+
+--> 8x Fluid Duct
 
 ***
 ### Used In
