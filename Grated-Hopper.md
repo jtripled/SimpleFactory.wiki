@@ -14,10 +14,11 @@ The Grated Hopper behaves identically to the Vanilla Hopper with one added piece
 ### Crafting
 Shapeless: 1x Iron Bars, 1x Hopper
 
-| ---------- |:----------:| ----------:|
-| Iron Ingot | Iron Bars  | Iron Ingot |
-| Iron Ingot | Chest      | Iron Ingot |
-|            | Iron Ingot |            |
+| | | |
+|-|-|-|
+|Iron Ingot|Iron Bars |Iron Ingot|
+|Iron Ingot|Chest     |Iron Ingot|
+|          |Iron Ingot|          |
 
 ***
 ### Used In
