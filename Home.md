@@ -7,5 +7,9 @@ While I have enjoyed playing Minecraft with the usual factory-based suspects (IC
 ### Contents
 Please examine the GitHub wiki to get started on the contents of the mod.
 ***
+### Known Issues
+* Tanks do not provide light if they contain a fluid with luminosity
+* Fluids in tanks occasionally display incorrectly
+***
 ### Alpha Release Disclaimer
 This is an alpha release of SimpleFactory. There is no guarantee that this version of this mod is safe on your servers. I recommend trying it in single player or on a brand new test server until I (with the help of you, brave alpha tester) can verify the mod is functional and safe. Please direct any feedback and bug reports to the comments section on Minecraft Forge.
