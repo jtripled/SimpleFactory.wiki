@@ -14,7 +14,13 @@ Item Ducts are similar to hoppers in that the move items from place to place. Ho
 
 ***
 ### Crafting
-This item has no currently listed recipes.
+| | | |
+|:-:|:-:|:-:|
+|Iron Ingot|Iron Ingot|Iron Ingot|
+|          |Chest     |          |
+|Iron Ingot|Iron Ingot|Iron Ingot|
+
+--> 8x Item Duct
 
 ***
 ### Used In
