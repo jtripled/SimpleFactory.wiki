@@ -15,7 +15,11 @@ Tanks are used for the storage of fluids. Tanks do not move fluids by themselves
 <br></br>
 ***
 ### Crafting
-This item has no currently listed recipes.
+| | | |
+|:-:|:-:|:-:|
+|Iron Ingot|Glass     |Iron Ingot|
+|Iron Ingot|Bucket    |Iron Ingot|
+|Iron Ingot|Glass     |Iron Ingot|
 
 ***
 ### Used In
